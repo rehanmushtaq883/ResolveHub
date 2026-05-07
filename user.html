@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/images/fav-icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/libs/bootsrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Userflow - Resolvehub</title>
+
+</head>
+
+<!-- -- section-2 --  -->
+<section class="section-2">
+    <div class="wrapper">
+        <div class="sidebar" id="sidebar">
+            <div class="d-flex justify-content-end w-100 d-lg-none d-block">
+                <button class="close-bar flat-btn p-3 pb-0" onclick="closeSidebar()"><i class="fa-solid fa-circle-xmark"></i></button>
+            </div>
+            <!-- main row  -->
+            <!-- -- side content --  -->
+            <div class="vertical-tabs ">
+                <!-- tab buttons  -->
+                <div class="d-flex align-items-start h-100 w-100">
+                    <div class="nav flex-column comp-flow nav-pills w-100 bg" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                        <div class="space-between">
+                            <div class="dash-logo">
+                                <a href="user.html">
+                                    <img src="assets/images/dashboard-logo.svg" alt="Dashboard Logo">
+                                </a>
+                            </div>
+
+                            <!-- feed button  -->
+                            <button class="nav-link icons active" id="v-pills-profile-tab" data-bs-toggle="pill" data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile" aria-selected="false"><i class="cust-ico feed-ico"></i>Feed</button>
+                            <!-- post button  -->
+                            <button class="nav-link icons" id="v-pills-disabled-tab" data-bs-toggle="pill" data-bs-target="#v-pills-disabled" type="button" role="tab" aria-controls="v-pills-disabled" aria-selected="false"><i class="cust-ico post-ico"></i>Post</button>
+                            <!-- mention button  -->
+                            <button class="nav-link icons" id="v-pills-messages-tab" data-bs-toggle="pill" data-bs-target="#v-pills-messages" type="button" role="tab" aria-controls="v-pills-messages" aria-selected="false"><i class="cust-ico mention-ico"></i>Mentions</button>
+                            <!-- setting button  -->
+                            <button class="nav-link icons" id="v-pills-settings-tab" data-bs-toggle="pill" data-bs-target="#v-pills-settings" type="button" role="tab" aria-controls="v-pills-settings" aria-selected="false"><i class="cust-ico setting-ico"></i>Profile
+                                Settings</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Log out button  -->
+                <div class="log-out w-100">
+                    <a href="#" class="logout-btn nav-links icons mt-2">
+                        <i class="cust-ico log-out-ico"></i> Log Out
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- main content  -->
+        <div class="main-content">
+            <!-- tab contents  -->
+            <div class="tab-content" id="v-pills-tabContent">
+
+                <!-- -- row 1 -- -->
+                <div class="row mt-3">
+                    <!-- col  -->
+                    <div class="col-12">
+                        <div class=" header bg">
+                            <!-- logo text  -->
+
+                            <div class="logo-text title d-flex gap-2">
+                                <button class="flat-btn d-md-block d-lg-none hamburger" onclick="openSidebar()"><i class="fa-solid fa-bars"></i></button>
+                                <h1>Feed</h1>
+                            </div>
+                            <!-- search bell dp  -->
+                            <div class="src-bell-dp">
+                                <!-- search bar  -->
+                                <div class="src-bar">
+                                    <form class="d-flex " role="search">
+                                        <input class="form-control search" id="src-icon" type="search" placeholder="Search" aria-label="Search">
+                                        <label for="src-icon" class="src-bar"> <i class="cust-ico search-ico"></i>
+                                        </label>
+
+                                    </form>
+
+                                </div>
+                                <!-- notification bell  -->
+                                <!-- .notification dropdown  -->
+                                <div class="bell-drop">
+                                    <div class="dropdown dropstart ">
+                                        <button class="flat-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            <div class="bell icons">
+                                                <i class="cust-ico bell-ico"></i>
+                                            </div>
+
+                                        </button>
+                                        <div class="bell-drop-card">
+                                            <div class="dropdown-menu ">
+                                                <div class="card-header">
+                                                    <div class="card-heading">
+                                                        <h2>Notification</h2>
+                                                    </div>
+                                                    <div class="heading-link">
+                                                        <a href="#">View All</a>
+                                                    </div>
+
+                                                </div>
+                                                <div class="border-line"></div>
+
+                                                <div class="notifi-msg notif-one">
+                                                    <div class="msg-date">
+                                                        <span>Today</span>
+                                                    </div>
+                                                    <div class="card-subheading">
+                                                        <div class="card-hilight">
+                                                            <h4>You’ve been tagged</h4>
+                                                        </div>
+                                                        <div class="msg-time bullet">
+                                                            <span>40 minutes ago</span>
+                                                        </div>
+
+                                                    </div>
+
+                                                    <div class="card-text">
+                                                        <p>Lorem ipsum dolor sit amet consectetur. Mauris risus adipiscing
+                                                            pulvinar mauris eu quis commodo mi porta.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="border-line"></div>
+                                                <div class="notifi-msg notif-two">
+                                                    <div class="msg-date"><span>Older</span></div>
+                                                    <div class="card-subheading
+                                                                    ">
+                                                        <div class="card-hilight">
+                                                            <h4>You’ve been tagged</h4>
+                                                        </div>
+
+                                                        <div class="msg-time bullet">
+                                                            <span>22 Jan 2025 | 11:07pm</span>
+                                                        </div>
+
+                                                    </div>
+                                                    <div class="card-text">
+                                                        <p>Lorem ipsum dolor sit amet consectetur. Mauris risus adipiscing
+                                                            pulvinar mauris eu quis commodo mi porta.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="notifi-msg notif-three">
+                                                    <div class="card-subheading
+                                                                    ">
+                                                        <div class="card-hilight">
+                                                            <h4>You’ve been tagged</h4>
+                                                        </div>
+                                                        <div class="msg-time bullet">
+                                                            <span>22 Jan 2025 | 11:07pm</span>
+                                                        </div>
+
+                                                    </div>
+                                                    <div class="card-text">
+                                                        <p>Lorem ipsum dolor sit amet consectetur. Mauris risus adipiscing
+                                                            pulvinar mauris eu quis commodo mi porta.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="notifi-msg notif-four">
+                                                    <div class="card-subheading">
+                                                        <div class="card-hilight">
+                                                            <h4>You’ve been tagged</h4>
+                                                        </div>
+                                                        <div class="msg-time bullet">
+                                                            <span>22 Jan 2025 | 11:07pm</span>
+                                                        </div>
+
+                                                    </div>
+                                                    <div class="card-text">
+                                                        <p>Lorem ipsum dolor sit amet consectetur. Mauris risus adipiscing
+                                                            pulvinar mauris eu quis commodo mi porta.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                                <!-- company dropdown  -->
+
+                                <div class="dropdown">
+                                    <button class="flat-btn drop-button dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        <!-- profile img  -->
+                                        <div class="dp">
+                                            <img src="assets/images/user-dp.svg" alt="Company Profile">
+                                        </div>
+                                        <!-- dp content  -->
+                                        <div class="user dp-content">
+
+                                            <h5>John Smiths</h5>
+                                            <span>5 Reviews</span>
+
+                                        </div>
+                                    </button>
+                                    <!-- dropdown-menu  -->
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+                <!-- feed content  -->
+                <div class="tab-pane fade show active" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab" tabindex="0">
+                    <!-- row 2  -->
+                    <div class="row  mt-3 d-flex flex-column-reverse flex-md-row">
+                        <div class="col-12 col-md-8">
+                            <div class="user-post bg mt-3 mt-md-0">
+                                <div class="user-row flex-column gap-3 flex-md-row align-items-start align-items-md-center">
+                                    <div class="user-info">
+                                        <div class="user-dp dp">
+                                            <img src="assets/images/trim-dp.png" alt="User Profile Phot">
+                                        </div>
+                                        <div class="user-name">
+                                            <h4>Trim</h4>
+                                            <span>23 Dec, 2024 at 12:34PM</span>
+                                        </div>
+                                    </div>
+                                    <!-- posts slect buttons  -->
+                                    <div class="feed-select">
+                                        <div class="slect-buttons user-flow pending-btn">
+                                            <span class="form-select flat-select"><i class="fa-regular fa-clock"></i> Pending</span>
+                                        </div>
+
+                                    </div>
+
+
+                                </div>
+
+                                <div class="border-line"></div>
+                                <div class="post-style">
+                                    <div class="post-heading">
+                                        <h4>Your portfolio is stopping you from geting that job
+                                        </h4>
+                                    </div>
+                                    <div class="post-para">
+                                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting
+                                            industry. Lorem Ipsum has been the industry's standard
+                                            dummy text ever since the 1500s, when an unknown printer took a
+                                            galley of type and scrambled it to make a type specimen
+                                            book.</p>
+                                    </div>
+                                </div>
+                                <div class="face-stars">
+                                    <div class="tag"><a href="#">@Facebook</a></div>
+
+                                    <div class="rating-stars">
+
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                                <div class="grey-bg">
+                                    <img src="assets/images/grey-bg.png" alt="">
+                                </div>
+                                <div class="post-icons mt-3">
+                                    <div class="row gx-2 gx-md-3">
+                                        <div class="col-4">
+                                            <button><span><i class="fa-regular fa-thumbs-up"></i> Upvote</span></button>
+                                        </div>
+                                        <div class="col-5">
+                                            <div class="comment-modal"> <!-- Button trigger modal -->
+                                                <button type="button" class="btn-primary" data-bs-toggle="modal" data-bs-target="#comment-modal">
+                                                    <span><i class="fa-regular fa-comment-dots"></i> Comment</span>
+
+                                                </button>
+
+                                            </div>
+                                        </div>
+                                        <div class="col-3">
+                                            <button><span><i class="fa-regular fa-paper-plane"></i> Share</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="user-post mt-3 bg">
+                                <div class="user-row flex-column gap-3 flex-md-row align-items-start align-items-md-center">
+                                    <div class="user-info">
+                                        <div class="user-dp dp">
+                                            <img src="assets/images/joseph-dp.png" alt="User Profile Phot">
+                                        </div>
+                                        <div class="user-name">
+                                            <h4>Josephine</h4>
+                                            <span>10 Jan, 2025 at 12:34PM</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- posts slect buttons  -->
+                                    <div class="feed-select">
+                                        <div class="slect-buttons user-flow resolved-btn">
+                                            <span class="form-select flat-select"><i class="fa-regular fa-circle-check"></i> Resolved</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="border-line"></div>
+                                <div class="post-style">
+                                    <div class="post-heading">
+                                        <h4>Your portfolio is stopping you from geting that job
+                                        </h4>
+                                    </div>
+                                    <div class="post-para">
+                                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting
+                                            industry. Lorem Ipsum has been the industry's standard
+                                            dummy text ever since the 1500s.</p>
+                                    </div>
+                                </div>
+                                <div class="face-stars">
+                                    <div class="tag"><a href="#">@Facebook</a></div>
+
+                                    <div class="rating-stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+
+                                <div class="post-icons">
+                                    <div class="row gx-2 gx-md-3">
+                                        <div class="col-4">
+                                            <button class="disabled"><span><i class="fa-regular fa-thumbs-up"></i> Upvote</span></button>
+                                        </div>
+                                        <div class="col-5">
+                                            <button class="disabled"><span><i class="fa-regular fa-comment-dots"></i> Comment</span></button>
+                                        </div>
+                                        <div class="col-3">
+                                            <button><span><i class="fa-regular fa-paper-plane"></i> Share</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="create-post bg">
+                                <div class="plus-icon ">
+                                    <a href="#" class="flex-center"><i class="cust-ico plus-ico"></i></a>
+
+
+                                </div>
+                                <div class="plus-title">
+                                    <h4>Let’s create a new post</h4>
+                                </div>
+                                <div class="new-post-btn">
+                                    <button type="button" class="site-btn mt-4" data-bs-toggle="modal" data-bs-target="#create-post">
+                                        Create Post
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+
+                </div>
+                <!-- post content  -->
+                <div class="tab-pane fade" id="v-pills-disabled" role="tabpanel" aria-labelledby="v-pills-disabled-tab" tabindex="0">
+
+                    <!-- row 2  -->
+                    <div class="row mt-3">
+                        <!-- col  -->
+                        <div class="col-12">
+                            <div class="post-tab bg">
+                                <div class="post-header flex-between">
+                                    <div class="post-tabs">
+                                        <h3>All Posts</h3>
+                                    </div>
+                                    <div class="right-btns">
+                                        <!-- slect button  -->
+                                        <div class="slect-buttons select">
+
+                                            <select class="form-select" aria-label="Default select example">
+                                                <option selected>Filter By Status</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                            </select>
+                                        </div>
+                                        <!-- slect button  -->
+                                        <div class="slect-buttons select">
+
+                                            <select class="form-select" aria-label="Default select example">
+                                                <option selected>Sort By Date</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                            </select>
+                                        </div>
+                                        <div class="new-post-btn">
+                                            <button type="button" class="modal-btn  p-0" data-bs-toggle="modal" data-bs-target="#new-post-modal">
+                                                <a href="#" class="site-btn">Create New Post</a>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="post-table table-responsive user-flow">
+                                    <table class="table ">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">Company Name</th>
+                                                <th scope="col">Description</th>
+                                                <th scope="col">Status</th>
+                                                <th scope="col">Date Created</th>
+                                                <th scope="col">Upvotes</th>
+                                                <th scope="col">Comments</th>
+                                                <th scope="col">Attachment</th>
+                                                <th scope="col">Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select pending-btn">
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-clock"></i> Pending</span>
+                                                    </div>
+                                                </td>
+                                                <td>07 Mar, 2025</td>
+                                                <td><span><i class="fa-regular  fa-thumbs-up"></i> 23</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 23</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td>
+                                                    <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button>
+
+                                                    <span>|</span>
+                                                    <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button>
+                                                </td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select pending-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-clock"></i> Pending</span>
+                                                </td>
+                                                <td>02 Mar, 2025</td>
+
+                                                <td>
+                                                    <span><i class="fa-regular fa-thumbs-up"></i> 100</span>
+                                                </td>
+                                                <td>
+                                                    <span><i class="fa-regular fa-comment-dots"></i> 06</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td>
+                                                    <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+                                                    </button>
+
+                                                    <span>|</span>
+
+                                                    <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button>
+                                                </td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select reopen-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-solid fa-arrows-rotate"></i> Reopen</span>
+                                                </td>
+                                                <td>26 Feb, 2025</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 26</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 89</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span>
+                                                    <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button>
+                                                </td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select resolved-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-circle-check"></i> Resolved</span>
+                                                </td>
+                                                <td>21 Feb, 2025</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 200</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 12</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span> <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select pending-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-clock"></i> Pending</span>
+                                                </td>
+                                                <td>16 Feb, 2025</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 14</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 07</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td>
+                                                    <button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button>
+                                                </td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select reopen-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-solid fa-arrows-rotate"></i> Reopen</span>
+                                                </td>
+                                                <td>12 Feb, 2025</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 05</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 0</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button></i><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select reopen-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-solid fa-arrows-rotate"></i> Reopen</span>
+                                                </td>
+                                                <td>15 Jan, 2025</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 100</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 89</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select pending-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-clock"></i> Pending</span>
+                                                </td>
+                                                <td>01 Jan, 2025</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 0</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 03</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select resolved-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-circle-check"></i> Resolved</span>
+                                                </td>
+                                                <td>31 Dec, 2024</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 03</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 12</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select pending-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-regular fa-clock"></i> Pending</span>
+                                                </td>
+                                                <td>22 Dec, 2024</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 0</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 09</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+
+                                            </tr>
+                                            <tr>
+                                                <td scope="row">Facebook</td>
+                                                <td>Lorem Ipsum is a dummy...</td>
+                                                <td>
+                                                    <div class="slect-buttons select reopen-btn">
+
+                                                        <span class="form-select flat-select"><i class="fa-solid fa-arrows-rotate"></i> Reopen</span>
+                                                </td>
+                                                <td>16 Dec, 2024</td>
+                                                <td><span><i class="fa-regular fa-thumbs-up"></i> 199</span>
+                                                </td>
+                                                <td><span><i class="fa-regular fa-comment-dots"></i> 100</span>
+                                                </td>
+                                                <td>-</td>
+                                                <td><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#edit-post-modal">
+                                                        <i class="cust-ico pen-ico"></i>
+
+                                                    </button><span>|</span><button type="button" class="modal-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                        <i class="cust-ico trash-ico"></i>
+                                                    </button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col-12">
+                            <div class="post-pagination">
+                                <div class="page-details">
+                                    Showing <span>1 of 9</span> pages
+                                </div>
+                                <div class="pagination">
+                                    <a href="#">
+                                        << </a>
+                                            <a href="#">&lt;</a>
+                                            <a href="#" class="active">1</a>
+                                            <a href="#">2</a>
+                                            <a href="#">3</a>
+                                            <a href="#">...</a>
+                                            <a href="#">9</a>
+                                            <a href="#">&gt;</a>
+                                            <a href="#">>></a>
+                                </div>
+                                <div class="page-number">
+                                    Go to page <input type="number" placeholder="1"> <a href="#"> Go ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- mention conent  -->
+                <div class="tab-pane fade " id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab" tabindex="0">
+
+                    <!-- row 2  -->
+                    <div class="row mt-3">
+                        <div class="col-12">
+                            <div class="mention-tab bg">
+                                <div class="mention-header">
+                                    <div class="left-heading">
+                                        <h3>All Mentions</h3>
+                                    </div>
+                                    <div class="right-checkbox">
+                                        <div class="form-check">
+                                            <div><label class="form-check-label" for="check-all">Mark As All Read</label></div>
+                                            <div>
+                                                <input class="form-check-input" type="checkbox" id="check-all">
+
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-one">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">40 minutes</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-one check-all">
+                                                </div>
+                                            </div>
+
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-two">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">26 Jan 2025 | 11:07pm</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-two check-all">
+                                                </div>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-three">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">22 Jan 2025 | 12:55pm</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-three check-all">
+                                                </div>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+
+
+
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-four">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">22 Jan 2025 | 11:07pm</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-four check-all">
+                                                </div>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-five">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">16 Jan 2025 | 01:20pm</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-five check-all">
+                                                </div>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-six">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">06 Jan 2025 | 11:07pm</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-six check-all">
+                                                </div>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+
+                                <div class="mention-checkboxes">
+                                    <label for="checkbox-seven">
+                                        <div class="checkbox-content">
+                                            <div class="heading-checkbox">
+                                                <div>
+                                                    <span class="bullet">02 Jan 2025 | 01:47pm</span>
+                                                    <h4>You’ve been Tagged</h4>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="checkbox-seven check-all">
+                                                </div>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum dolor sit amet consectetur. Proin nibh fusce nibh est.</p>
+                                        </div>
+                                    </label>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- profile setting content  -->
+                <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab" tabindex="0">
+
+                    <!-- row 2 -->
+                    <div class="row mt-3">
+                        <div class="col-12">
+                            <div class="setting-tab bg">
+                                <ul class="nav nav-underline mb-3" id="pills-tab-inner" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link active" id="pills-profile-inner-tab" data-bs-toggle="pill" data-bs-target="#pills-profile-inner" type="button" role="tab" aria-controls="pills-profile-inner" aria-selected="true">Profile</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="pills-account-inner-tab" data-bs-toggle="pill" data-bs-target="#pills-account-inner" type="button" role="tab" aria-controls="pills-account-inner" aria-selected="false">Account</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="pills-posts-inner-tab" data-bs-toggle="pill" data-bs-target="#pills-posts-inner" type="button" role="tab" aria-controls="pills-posts-inner" aria-selected="false">Posts</button>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="pills-notification-inner-tab" data-bs-toggle="pill" data-bs-target="#pills-notification-inner" type="button" role="tab" aria-controls="pills-notification-inner" aria-selected="false">Notification</button>
+                                    </li>
+
+                                </ul>
+                                <div class="tab-content" id="pills-tabContent-inner">
+                                    <!-- profile tab  -->
+                                    <div class="tab-pane fade  show active" id="pills-profile-inner" role="tabpanel" aria-labelledby="pills-profile-inner-tab" tabindex="0">
+
+                                        <div class="profile-tab height-vh">
+                                            <div class="inner-content">
+                                                <h3>Edit Profile</h3>
+                                                <div class="edit-img">
+                                                    <img src="assets/images/user-dp.svg" alt="Porfile Photo">
+                                                    <i class="pen-icon cust-ico"></i>
+                                                    <a href="#">Update Photo</a>
+                                                </div>
+                                                <div class="profile-form">
+                                                    <div class="first-name">
+                                                        <label for="first-name" class="form-label">First Name</label>
+                                                        <input type="text" class="form-control" id="first-name" placeholder="First Name">
+                                                    </div>
+                                                    <div class="last-name">
+                                                        <label for="last-name" class="form-label">Last Name</label>
+                                                        <input type="text" class="form-control" id="last-name" placeholder="Last Name">
+                                                    </div>
+                                                    <div class="user-number">
+                                                        <label for="user-number" class="form-label">Phone Number</label>
+                                                        <input type="number" class="form-control" id="user-number" placeholder="Phone Number">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="profile-btns">
+                                                <button type="button" class="cancel-btn btn"><a href="#">Cancel</a></button>
+                                                <button type="button" class="save-btn btn"><a href="#"></a>Save Changes</button>
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-account-inner" role="tabpanel" aria-labelledby="pills-account-inner-tab" tabindex="0">
+                                        <div class="account-tab height-vh">
+                                            <div class="inner-content">
+                                                <h3>Account</h3>
+                                                <div class="account-names">
+                                                    <div class="input">
+                                                        <label for="email-address" class="form-label">Email-Address</label>
+                                                        <input type="email" class="form-control" id="email-address" placeholder="albertsmith@gmail.com">
+                                                    </div>
+                                                    <div class="input">
+                                                        <label for="mobile-number" class="form-label">Phone Number</label>
+                                                        <input type="number" class="form-control" id="mobile-number" placeholder="Phone Number">
+                                                    </div>
+                                                </div>
+                                                <h3>Change Password</h3>
+                                                <div class="account-passwords">
+                                                    <div class="input">
+                                                        <label for="old-password" class="form-label">Old Password</label>
+                                                        <input type="password" class="form-control" id="old-password" placeholder="************">
+                                                    </div>
+                                                    <div class="input">
+                                                        <label for="new-password" class="form-label">New Password</label>
+                                                        <input type="password" class="form-control" id="new-password" placeholder="Enter New Password">
+                                                    </div>
+
+                                                    <div class="input">
+                                                        <label for="confirm-new-password" class="form-label">Confirm New Password</label>
+                                                        <input type="password" class="form-control" id="confirm-new-password" placeholder="New Password">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="profile-btns">
+                                                <button type="button" class="cancel-btn btn"><a href="#">Cancel</a></button>
+                                                <button type="button" class="save-btn btn"><a href="#"></a>Save Changes</button>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-posts-inner" role="tabpanel" aria-labelledby="pills-posts-inner-tab" tabindex="0">
+                                        <div class="setting-post h-100">
+                                            <div class="inner-content">
+                                                <div class="post-radio">
+                                                    <h3>Posts Settings</h3>
+                                                    <h4>Post Visibility</h4>
+                                                    <label for="public">
+                                                        <div class="radio-btn">
+                                                            <input type="radio" class="form-check-input" id="public" name="visibility" checked>
+                                                            <h4>Public</h4>
+
+                                                        </div>
+                                                        <p>Anyone can view and engage with your complaint post.</p>
+                                                    </label>
+                                                    <label for="private">
+                                                        <div class="radio-btn">
+                                                            <input type="radio" class="form-check-input" id="private" name="visibility">
+                                                            <h4>Private</h4>
+
+                                                        </div>
+                                                        <p>Only you and the relevant company/support team can see it.</p>
+                                                    </label>
+                                                </div>
+                                                <div class="border-line"></div>
+
+                                                <div class="post-edit-del">
+                                                    <h4>Post Editing & Deletion</h4>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="edit-post">
+                                                        <label for="edit-post">
+                                                            Allow editing posts.
+                                                        </label>
+
+
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="delete-post">
+                                                        <label for="delete-post">
+                                                            Allow deleting posts anytime.
+                                                        </label>
+
+
+                                                    </div>
+                                                </div>
+                                                <div class="border-line"></div>
+
+
+                                                <div class="post-hashtag">
+                                                    <h4>Hashtag & Category Settings</h4>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="hashtag">
+                                                        <label for="hashtag">
+                                                            Allow hashtags for better categorization (e.g., #CustomerService, #DeliveryIssue).
+                                                        </label>
+
+
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" id="enable-catagory">
+                                                        <label for="enable-catagory">
+                                                            Enable category selection for posts (e.g., "Billing Issue," "Product Defect")
+                                                        </label>
+
+
+                                                    </div>
+                                                </div>
+                                                <div class="border-line"></div>
+                                                <div class="setting-toggle-btn">
+                                                    <div class="toggle-content">
+                                                        <h4>Enable category selection for posts</h4>
+                                                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                                                    </div>
+                                                    <div class="form-check form-switch toggle-style">
+                                                        <label class="form-check-label" for="post-catagory">
+                                                            <input class="form-check-input" type="checkbox" role="switch" id="post-catagory">
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="profile-btns">
+                                                <button type="button" class="cancel-btn btn"><a href="#">Cancel</a></button>
+                                                <button type="button" class="save-btn btn"><a href="#"></a>Save Changes</button>
+
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-notification-inner" role="tabpanel" aria-labelledby="pills-notification-inner-tab" tabindex="0">
+                                        <div class="setting-notification h-100">
+                                            <h3>Notification Settings</h3>
+                                            <div class="setting-toggle-btn">
+                                                <div class="toggle-content">
+                                                    <h4>Pop Up notifications on desktop</h4>
+                                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                                                </div>
+                                                <div class="form-check form-switch toggle-style">
+                                                    <label class="form-check-label" for="post-catagory">
+                                                        <input class="form-check-input" type="checkbox" role="switch" id="post-catagory" checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="border-line"></div>
+                                            <div class="setting-toggle-btn">
+                                                <div class="toggle-content">
+                                                    <h4>Notify me when someone comment on my post</h4>
+                                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                                                </div>
+                                                <div class="form-check form-switch toggle-style">
+                                                    <label class="form-check-label" for="post-catagory">
+                                                        <input class="form-check-input" type="checkbox" role="switch" id="post-catagory" checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="border-line"></div>
+                                            <div class="setting-toggle-btn">
+                                                <div class="toggle-content">
+                                                    <h4>Notify me when a company responds.</h4>
+                                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                                                </div>
+                                                <div class="form-check form-switch toggle-style">
+                                                    <label class="form-check-label" for="post-catagory">
+                                                        <input class="form-check-input" type="checkbox" role="switch" id="post-catagory" checked>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="border-line"></div>
+                                            <div class="setting-toggle-btn">
+                                                <div class="toggle-content">
+                                                    <h4>Pause all notifications</h4>
+                                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+                                                </div>
+                                                <div class="form-check form-switch toggle-style">
+                                                    <label class="form-check-label" for="post-catagory">
+                                                        <input class="form-check-input" type="checkbox" role="switch" id="post-catagory">
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="profile-btns">
+                                            <button type="button" class="cancel-btn btn"><a href="#">Cancel</a></button>
+                                            <button type="button" class="save-btn btn"><a href="#"></a>Save Changes</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- Modal 1 comment moal-->
+<div class="comment-modal">
+    <div class="modal fade" id="comment-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content">
+                <div class="issuetype-modal bg">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">All Comments</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="comment-section">
+                            <div class="user-img">
+                                <img src="assets/images/mike.png" alt="Mike">
+                            </div>
+                            <div class="comment-text">
+                                <div class="user-name">
+                                    <h5>Mike Johnson</h5>
+                                </div>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Diam nisi, cras neque, lorem vel vulputate vitae aliquam. Pretium tristique nisi, ut commodo fames. Porttitor et sagittis egestas vitae metus, odio tristique amet, duis. Nunc tortor elit aliquet quis in mauris.</p>
+                            </div>
+                        </div>
+                        <span>5m</span>
+                        <div class="comment-section">
+                            <div class="user-img">
+                                <img src="assets/images/mike.png" alt="Mike">
+                            </div>
+                            <div class="comment-text">
+                                <div class="user-name">
+                                    <h5>Cameron William</h5>
+                                </div>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Diam nisi, cras neque, lorem vel vulputate vitae aliquam. Pretium tristique nisi, ut commodo fames. Porttitor et sagittis egestas vitae metus, odio tristique amet, duis. Nunc tortor elit aliquet quis in mauris.</p>
+                            </div>
+                        </div>
+                        <span>5m</span>
+                        <div class="comment-section">
+                            <div class="user-img">
+                                <img src="assets/images/mike.png" alt="Mike">
+                            </div>
+                            <div class="comment-text">
+                                <div class="user-name">
+                                    <h5>Albert Smith</h5>
+                                </div>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Diam nisi, cras neque, lorem vel vulputate vitae aliquam. Pretium tristique nisi, ut commodo fames. Porttitor et sagittis egestas vitae metus, odio tristique amet, duis. Nunc tortor elit aliquet quis in mauris.</p>
+                            </div>
+                        </div>
+                        <span>5m</span>
+                    </div>
+                    <div class="modal-footer flex-nowrap">
+                        <div class="comment-dp dp">
+                            <label for="comment"><img src="assets/images/user-dp.png" alt="5 Reviews">
+                            </label>
+                        </div>
+                        <div class="comment-input w-100">
+                            <input type="text" class="form-control" id="comment" placeholder="Jot Something Down">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal 2 create issue type -->
+<div class="create-issue-type">
+    <div class="modal fade" id="issue-type" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content create-issue-type bg">
+                <div class=" create-issue-type bg">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Create New Issue Type</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="#" class="issue-modal ">
+                            <label for="create-issue" class="form-label">Add New Issue Type</label>
+                            <input type="text" class="form-control" id="create-issue" placeholder="Add here...">
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class=" btn " data-bs-dismiss="modal">Cancel</button>
+                        <button type="button" class="btn modal-btn btn-secondary">Save</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal 3 create post -->
+<div class="new-post-modal">
+    <div class="modal fade" id="create-post" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content">
+                <div class="new-post-modal bg">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">New Post</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="alert-msg">
+                            <p>Please be aware that while your post will be publicly visible, any personal information you provide will only be shared with the relevant company to resolve your issue, provided they are part of our contract.</p>
+                        </div>
+                        <div class="new-post-form">
+                            <div class="company-name">
+                                <label for="company-name" class="form-label">Company Name</label>
+                                <!-- slect button  -->
+                                <div class="slect-buttons select company-select">
+
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected>Company Name</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="account-number">
+                                <label for="account-number" class="form-label">Account Number</label>
+                                <!-- slect button  -->
+                                <input type="text" class="form-control" id="account-number" placeholder="Account Number">
+                            </div>
+                        </div>
+                        <div class="new-post-content">
+                            <div class="text-header">
+                                <div class="text-heading">
+                                    <span>Type here...</span>
+                                </div>
+                                <div class="text-features">
+                                    <i class="fa-solid fa-bold"></i><span>|</span>
+                                    <i class="fa-solid fa-list"></i><span>|</span>
+                                    <i class="fa-solid fa-paperclip"></i><span>|</span>
+                                    <i class="fa-regular fa-face-smile"></i>
+                                </div>
+                            </div>
+                            <textarea rows="6"></textarea>
+                        </div>
+                        <div class="new-post-stars">
+                            <span>Overall Rating</span>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="new-post-checkbox">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="checkbox" required>
+                                <label class="form-check-label" for="checkbox">
+                                    <p>I agree to the <a href="#">terms & Conditions</a> &
+                                        <a href="#">Privacy Policy</a>
+                                    </p>
+                                </label>
+
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class=" btn " data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn modal-btn btn-secondary">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal 4 create new post -->
+<div class="new-post-modal">
+    <div class="modal fade" id="new-post-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content">
+                <div class="new-post-modal bg">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">New Post</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="alert-msg">
+                            <p>Please be aware that while your post will be publicly visible, any personal information you provide will only be shared with the relevant company to resolve your issue, provided they are part of our contract.</p>
+                        </div>
+                        <div class="new-post-form">
+                            <div class="company-name">
+                                <label for="company-name" class="form-label">Company Name</label>
+                                <!-- slect button  -->
+                                <div class="slect-buttons select company-select">
+
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected>Company Name</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="account-number">
+                                <label for="account-number" class="form-label">Account Number</label>
+                                <!-- slect button  -->
+                                <input type="text" class="form-control" id="account-number" placeholder="Account Number">
+                            </div>
+                        </div>
+                        <div class="new-post-content">
+                            <div class="text-header">
+                                <div class="text-heading">
+                                    <span>Type here...</span>
+                                </div>
+                                <div class="text-features">
+                                    <i class="fa-solid fa-bold"></i><span>|</span>
+                                    <i class="fa-solid fa-list"></i><span>|</span>
+                                    <i class="fa-solid fa-paperclip"></i><span>|</span>
+                                    <i class="fa-regular fa-face-smile"></i>
+                                </div>
+                            </div>
+                            <textarea rows="6"></textarea>
+                        </div>
+                        <div class="new-post-stars">
+                            <span>Overall Rating</span>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="new-post-checkbox">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="checkbox" required>
+                                <label class="form-check-label" for="checkbox">
+                                    <p>I agree to the <a href="#">terms & Conditions</a> &
+                                        <a href="#">Privacy Policy</a>
+                                    </p>
+                                </label>
+
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class=" btn " data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn modal-btn btn-secondary">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal 5 edit post-->
+<div class="new-post-modal">
+    <div class="modal fade" id="edit-post-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content">
+                <div class="new-post-modal bg">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Edit Post</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+
+                        <div class="new-post-form">
+                            <div class="company-name">
+                                <label for="company-name" class="form-label">Company Name</label>
+                                <!-- slect button  -->
+                                <div class="slect-buttons select company-select">
+
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected>Dummy Company Name</option>
+                                        <option value="1">One</option>
+                                        <option value="2">Two</option>
+                                        <option value="3">Three</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="account-number">
+                                <label for="account-number" class="form-label">Account Number</label>
+                                <!-- slect button  -->
+                                <input type="text" class="form-control" id="account-number" placeholder="Account Number">
+                            </div>
+                        </div>
+                        <div class="new-post-content">
+                            <div class="text-header">
+                                <div class="text-heading">
+                                    <span>Type here...</span>
+                                </div>
+                                <div class="text-features">
+                                    <i class="fa-solid fa-bold"></i><span>|</span>
+                                    <i class="fa-solid fa-list"></i><span>|</span>
+                                    <i class="fa-solid fa-paperclip"></i><span>|</span>
+                                    <i class="fa-regular fa-face-smile"></i>
+                                </div>
+                            </div>
+                            <textarea rows="6">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanges.</textarea>
+                        </div>
+                        <div class="new-post-stars">
+                            <span>Overall Rating</span>
+                            <i class="star-color fa-solid fa-star"></i>
+                            <i class="star-color fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="new-post-checkbox">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="post-checkbox" required>
+                                <label class="form-check-label" for="post-checkbox">
+                                    <p>I agree to the <a href="#">terms & Conditions</a> &
+                                        <a href="#">Privacy Policy</a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class=" btn " data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn modal-btn btn-secondary">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal 6 delete modal -->
+<div class="delete-modal">
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog  modal-dialog-centered">
+            <div class="modal-content create-issue-type bg">
+                <div class="delete-post bg">
+                    <div class="modal-header">
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="delete-icon"><i class="cust-ico trash-ico"></i></div>
+                        <h2>Are you sure?</h2>
+                        <p>Do you really want to remove this post?</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class=" btn" data-bs-dismiss="modal">No</button>
+                        <button type="button" class="btn modal-btn btn-secondary">Yes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="assets/libs/bootsrap/bootstrap.bundle.min.js"></script>
+<script src="assets/libs/jquery.min.js"></script>
+<script>
+    // side bar
+    function openSidebar() {
+        document.getElementById("sidebar").classList.add("show");
+    }
+    function closeSidebar() {
+        document.getElementById("sidebar").classList.remove("show");
+    }
+</script>
+</body>
+
+</html>

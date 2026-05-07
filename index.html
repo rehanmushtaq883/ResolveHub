@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/images/fav-icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/libs/bootsrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="    https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Sign Up - Resolvehub</title>
+</head>
+
+<body>
+    <!-- -- section --  -->
+    <section class="section-1">
+        <div class="container">
+            <!--  logo img  -->
+            <div class="row mt-0">
+                <div class="col-md-6 col-lg-5">
+                    <a href="#" class="logo d-flex justify-content-center">
+                        <img src="assets/images/logo.svg" alt="Logo">
+                    </a>
+                </div>
+            </div>
+            <div class="row  flex-column-reverse flex-md-row justify-content-between align-items-center">
+                <div class="col-md-6 col-lg-5">
+                    <div class="signup-page user-form">
+                        <!--  heading 1   -->
+                        <div class="heading">
+                            <h1>Create Your Account</h1>
+                        </div>
+                        <!-- -- tabbing --  -->
+                        <ul class="form-tab nav nav-pills" id="myTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class=" nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#individual" type="button" role="tab" aria-controls="home" aria-selected="true">Individual</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#company" type="button" role="tab" aria-controls="profile" aria-selected="false">Company</button>
+                            </li>
+                        </ul>
+
+                        <!-- -- individual tab --  -->
+
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="individual" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+                                <!-- -- individual form --  -->
+
+                                <form action="#" class="needs-validation" novalidate>
+                                    <!-- -- text feild --  -->
+                                    <div>
+                                        <label for="name" class="form-label">Name</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Name" required>
+                                        <div class="invalid-feedback">
+                                            Please enter your name.
+                                        </div>
+                                    </div>
+                                    <!-- -- text feild --  -->
+                                    <div>
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="text" class="form-control" id="email" placeholder="Email Address" required>
+                                        <div class="invalid-feedback">
+                                            Please enter the email address.
+                                        </div>
+                                    </div>
+                                    <!-- password field  -->
+                                    <div class="password-eye">
+                                        <label for="password" class="form-label">Password</label>
+                                        <input type="password" class="form-control" placeholder="Password" id="password" required>
+                                        <i class="fa-solid fa-eye-slash"></i>
+                                        <div class="invalid-feedback">
+                                            Please enter the password.
+                                        </div>
+                                    </div>
+                                    <!-- password field  -->
+                                    <div class="password-eye">
+                                        <label for="confirm-password" class="form-label">Confirm Password</label>
+                                        <input type="password" class="form-control" placeholder="Confirm Password" id="confirm-password" required>
+                                        <i class="fa-solid fa-eye-slash"></i>
+                                        <div class="invalid-feedback">
+                                            Please confirm the password.
+                                        </div>
+                                    </div>
+
+                                    <!-- checkbox  -->
+                                    <div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+                                            <label class="form-check-label" for="invalidCheck">
+                                                <p> By signing up, I agree to the <a href="#">terms & Conditions</a> &
+                                                    <a href="#">Privacy Policy</a>
+                                                </p>
+                                            </label>
+                                            <div class="invalid-feedback">
+                                                You must agree before submitting.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- button  -->
+                                    <div>
+                                        <button class="site-btn mt-40" type="submit">Sign Up</button>
+                                    </div>
+                                    <!-- login link  -->
+                                    <div class="para">
+                                        <p>Already have an account? <a href="login.html">Log in</a></p>
+                                        </p>
+                                    </div>
+
+                                </form>
+                            </div>
+                            <!-- -- company tab --  -->
+                            <div class="tab-pane" id="company" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+
+                                <!-- -- company form --  -->
+
+                                <form class="needs-validation" novalidate="">
+                                    <!-- -- text feild --  -->
+                                    <div>
+                                        <label for="company-name" class="form-label">Company Name</label>
+                                        <input type="text" class="form-control" id="company-name" placeholder="Company Name" required="">
+                                        <div class="invalid-feedback">
+                                            Please enter the company name.
+                                        </div>
+
+                                    </div>
+                                    <!-- text field -->
+                                    <div>
+                                        <label for="company-web" class="form-label">Company Website</label>
+                                        <input type="text" class="form-control" id="company-web" placeholder="Company Website" required="">
+                                        <div class="invalid-feedback">
+                                            please enter the company website.
+                                        </div>
+                                    </div>
+                                    <!-- password field  -->
+                                    <div class="password-eye">
+                                        <label for="password" class="form-label">Password</label>
+                                        <input type="password" class="form-control" placeholder="Password" id="password" required="">
+                                        <i class="fa-solid fa-eye-slash"></i>
+                                        <div class="invalid-feedback">
+                                            Please enter the password.
+                                        </div>
+                                    </div>
+                                    <!-- password field  -->
+                                    <div class="password-eye">
+                                        <label for="confirm-password" class="form-label">Confirm Password</label>
+                                        <input type="password" class="form-control" placeholder="Confirm Password" id="confirm-password" required="">
+                                        <i class="fa-solid fa-eye-slash"></i>
+                                        <div class="invalid-feedback">
+                                            Please enter the confirm password.
+                                        </div>
+                                    </div>
+                                    <!-- checkbox  -->
+                                    <div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="invalidcheck" required>
+                                            <label class="form-check-label" for="invalidcheck">
+                                                <p> By signing up, I agree to the <a href="#">terms & Conditions</a> &
+                                                    <a href="#">Privacy Policy</a>
+                                                <div class="invalid-feedback">
+                                                    You must agree before submitting.
+                                                </div>
+                                        </div>
+                                    </div>
+                                    <!-- button  -->
+                                    <div>
+                                        <a href="company.html"><button class="site-btn mt-40" type="submit">Sign Up</button></a>
+                                    </div>
+                                    <!-- Login link  -->
+                                    <div class="para">
+                                        <p>Already have an account? <a href="login.html">Log in</a></p>
+                                    </div>
+                                </form>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- -- carousel --  -->
+                <div class="col-md-6">
+                    <div class="slider-wrapper bg">
+                        <div id="carouselExampleIndicators" class="carousel slide">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <!--  slider content -->
+                                <div class="carousel-item active">
+                                    <div class="heading">
+                                        <h2>Features Here</h2>
+                                    </div>
+                                    <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum
+                                        dolor sit amet consectetur. Proin nibh
+                                        fusce nibh est.</p>
+                                    <div class="slider-img">
+                                        <img src="assets/images/agent.png" alt="Customer Helper">
+
+                                    </div>
+                                </div>
+                                <!--  slider content   -->
+                                <div class="carousel-item ">
+                                    <div class="heading">
+                                        <h2>Features Here</h2>
+                                    </div>
+                                    <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum
+                                        dolor sit amet consectetur. Proin nibh
+                                        fusce nibh est.</p>
+                                    <div class="slider-img">
+                                        <img src="assets/images/agent.png" alt="Customer Helper">
+
+                                    </div>
+                                </div>
+                                <!--  slider content   -->
+                                <div class="carousel-item">
+                                    <div class="heading">
+                                        <h2>Features Here</h2>
+                                    </div>
+                                    <p>Lorem ipsum dolor sit amet consectetur. Proin nibh fusce ligula est. Lorem ipsum
+                                        dolor sit amet consectetur. Proin nibh
+                                        fusce nibh est.</p>
+                                    <div class="slider-img">
+                                        <img src="assets/images/agent.png" alt="Customer Helper">
+
+                                    </div>
+                                </div>
+
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <script src="assets/libs/bootsrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/libs/jquery.min.js"></script>
+    <script>
+        (() => {
+            'use strict'
+
+            // Fetch all the forms we want to apply custom Bootstrap validation styles to
+            const forms = document.querySelectorAll('.needs-validation')
+
+            // Loop over them and prevent submission
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    }
+
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+</body>
+
+</html>
